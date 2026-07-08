@@ -11,6 +11,11 @@
     "preview": "vite preview",
     "lint": "eslint ."
   },
+  "scripts": {
+  "dev": "concurrently \"npm run vite\" \"wait-on http://localhost:5173 && electron .\"",
+  "build": "vite build",
+  "electron-build": "electron-builder"
+},
   "dependencies": {
     "@tailwindcss/vite": "^4.3.2",
     "axios": "^1.18.1",
@@ -47,5 +52,15 @@
     "globals": "^17.7.0",
     "vite": "^8.1.1",
     "wait-on": "^9.0.10"
+
+  },
+  "build": {
+  "appId": "com.luna.ai",
+  "productName": "Luna AI",
+  "win": {
+    "target": [
+      "nsis"
+    ]
   }
+}
 }

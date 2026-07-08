@@ -1,5 +1,5 @@
 // electron/main.js
-import pdf from "pdf-parse";
+import * as pdf from "pdf-parse";
 import mammoth from "mammoth";
 import XLSX from "xlsx";
 import {
