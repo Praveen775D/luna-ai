@@ -1,0 +1,149 @@
+.header {
+
+    height:64px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+
+    padding:0 25px;
+
+
+    background:#212121;
+
+
+    border-bottom:1px solid #2f2f2f;
+
+}
+
+
+
+
+.headerLeft {
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+
+
+.title {
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+}
+
+
+
+.headerLeft h2 {
+
+
+    margin:0;
+
+    font-size:20px;
+
+    color:white;
+
+}
+
+
+
+.headerLeft span {
+
+
+    font-size:12px;
+
+    color:#9ca3af;
+
+
+}
+
+
+
+
+
+
+
+.headerRight {
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+
+
+
+
+.status {
+
+
+    display:flex;
+
+    align-items:center;
+
+    gap:6px;
+
+
+    font-size:13px;
+
+
+    color:#22c55e;
+
+
+}
+
+
+
+
+
+.status svg {
+
+    font-size:10px;
+
+    fill:#22c55e;
+
+}
+
+
+
+
+
+.model {
+
+
+    display:flex;
+
+    align-items:center;
+
+    gap:7px;
+
+
+    padding:8px 12px;
+
+
+    background:#2f2f2f;
+
+
+    border-radius:8px;
+
+
+    color:#d1d5db;
+
+
+    font-size:13px;
+
+
+}

@@ -1,0 +1,356 @@
+.sidebar {
+
+    width:260px;
+    height:100vh;
+
+    background:#171717;
+
+    display:flex;
+    flex-direction:column;
+
+    padding:14px;
+
+    border-right:1px solid #2f2f2f;
+
+    color:white;
+
+}
+
+
+/* Logo */
+
+.logoArea {
+
+    display:flex;
+    align-items:center;
+
+    gap:12px;
+
+    padding:10px;
+
+    margin-bottom:15px;
+
+}
+
+
+.logoCircle {
+
+    width:40px;
+    height:40px;
+
+    border-radius:50%;
+
+    background:#2f2f2f;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:22px;
+
+}
+
+
+.logoArea h2 {
+
+    font-size:18px;
+
+    margin:0;
+
+    color:#fff;
+
+}
+
+
+.logoArea span {
+
+    font-size:12px;
+
+    color:#9ca3af;
+
+}
+
+
+
+
+/* New Chat */
+
+.newChat {
+
+    height:42px;
+
+    border-radius:10px;
+
+    border:1px solid #3f3f3f;
+
+    background:transparent;
+
+    color:white;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:8px;
+
+    cursor:pointer;
+
+    font-size:14px;
+
+    margin-bottom:12px;
+
+}
+
+
+.newChat:hover {
+
+    background:#2f2f2f;
+
+}
+
+
+
+
+
+/* Search */
+
+.searchBox {
+
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+
+    background:#212121;
+
+
+    padding:10px 12px;
+
+
+    border-radius:10px;
+
+
+    margin-bottom:15px;
+
+
+}
+
+
+.searchBox svg {
+
+    color:#9ca3af;
+
+}
+
+
+.searchBox input {
+
+
+    width:100%;
+
+    background:none;
+
+    border:none;
+
+    outline:none;
+
+    color:white;
+
+    font-size:14px;
+
+}
+
+
+.searchBox input::placeholder {
+
+    color:#8e8e8e;
+
+}
+
+
+
+
+
+
+/* History Title */
+
+
+.historyTitle {
+
+
+    display:flex;
+
+    align-items:center;
+
+
+    gap:8px;
+
+
+    color:#8e8e8e;
+
+
+    font-size:12px;
+
+
+    margin:14px 8px 8px;
+
+
+}
+
+
+
+
+
+
+
+/* Chat Items */
+
+
+.historyItem {
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    gap:10px;
+
+
+    padding:10px;
+
+
+    border-radius:8px;
+
+
+    color:#d1d5db;
+
+
+    cursor:pointer;
+
+
+    font-size:14px;
+
+
+}
+
+
+.historyItem:hover {
+
+
+    background:#2f2f2f;
+
+
+}
+
+
+
+.historyItem span {
+
+
+    flex:1;
+
+
+    overflow:hidden;
+
+
+    white-space:nowrap;
+
+
+    text-overflow:ellipsis;
+
+
+}
+
+
+
+
+.delete {
+
+
+    opacity:0;
+
+    color:#888;
+
+    transition:.2s;
+
+}
+
+
+.historyItem:hover .delete {
+
+
+    opacity:1;
+
+}
+
+
+
+
+
+
+/* Bottom Settings */
+
+
+.bottomMenu {
+
+
+    margin-top:auto;
+
+}
+
+
+
+.bottomMenu button {
+
+
+    width:100%;
+
+
+    height:42px;
+
+
+    border:none;
+
+
+    border-radius:8px;
+
+
+    background:transparent;
+
+
+    color:#d1d5db;
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    gap:12px;
+
+
+    padding-left:12px;
+
+
+    cursor:pointer;
+
+
+}
+
+
+
+.bottomMenu button:hover {
+
+
+    background:#2f2f2f;
+
+
+}

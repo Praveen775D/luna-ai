@@ -1,0 +1,279 @@
+/* ==========================================
+   CHAT WINDOW
+========================================== */
+
+.chatWindow{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    overflow:hidden;
+    background:#212121;
+}
+
+/* ==========================================
+   MESSAGE AREA
+========================================== */
+
+.messages{
+    flex:1;
+    overflow-y:auto;
+    overflow-x:hidden;
+    padding:40px 90px;
+    scroll-behavior:smooth;
+}
+
+.messages::-webkit-scrollbar{
+    width:8px;
+}
+
+.messages::-webkit-scrollbar-track{
+    background:transparent;
+}
+
+.messages::-webkit-scrollbar-thumb{
+    background:#454545;
+    border-radius:20px;
+}
+
+.messages::-webkit-scrollbar-thumb:hover{
+    background:#666;
+}
+
+/* ==========================================
+   WELCOME
+========================================== */
+
+.welcome{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    margin-top:120px;
+}
+
+.welcome h1{
+    color:#fff;
+    font-size:44px;
+    font-weight:700;
+    margin-bottom:12px;
+}
+
+.welcome p{
+    color:#9ca3af;
+    font-size:17px;
+}
+
+.cards{
+    margin-top:45px;
+    display:grid;
+    grid-template-columns:repeat(2,250px);
+    gap:18px;
+}
+
+.cards div{
+    background:#2f2f2f;
+    border:1px solid #3b3b3b;
+    padding:24px;
+    border-radius:18px;
+    color:white;
+    cursor:pointer;
+    transition:.25s;
+}
+
+.cards div:hover{
+    transform:translateY(-5px);
+    background:#383838;
+    border-color:#555;
+}
+
+/* ==========================================
+   MESSAGE
+========================================== */
+
+.message{
+    display:flex;
+    align-items:flex-start;
+    gap:14px;
+    margin-bottom:28px;
+}
+
+.message.user{
+    flex-direction:row-reverse;
+}
+
+.avatar{
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:20px;
+    flex-shrink:0;
+}
+
+.assistant .avatar{
+    background:#7c3aed;
+}
+
+.user .avatar{
+    background:#2563eb;
+}
+
+.bubble{
+    max-width:75%;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    border-radius:18px;
+    padding:18px;
+    color:white;
+    word-break:break-word;
+    line-height:1.7;
+}
+
+.assistant .bubble{
+    background:#2f2f2f;
+    border:1px solid #444;
+}
+
+.user .bubble{
+    background:#2563eb;
+}
+
+/* ==========================================
+   CONTENT
+========================================== */
+
+.messageContent{
+    white-space:pre-wrap;
+    font-size:15px;
+}
+
+.messageFooter{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:8px;
+}
+
+.messageTime{
+    font-size:11px;
+    color:#bdbdbd;
+}
+
+.messageActions{
+    display:flex;
+    gap:8px;
+}
+
+.msgBtn{
+    width:32px;
+    height:32px;
+    border:none;
+    border-radius:8px;
+    background:transparent;
+    color:white;
+    cursor:pointer;
+    transition:.25s;
+}
+
+.msgBtn:hover{
+    background:rgba(255,255,255,.12);
+}
+
+/* ==========================================
+   CODE BLOCKS
+========================================== */
+
+pre{
+    background:#171717;
+    padding:16px;
+    border-radius:12px;
+    overflow:auto;
+    font-size:14px;
+    margin-top:12px;
+}
+
+code{
+    font-family:Consolas, monospace;
+}
+
+/* ==========================================
+   INLINE IMAGE
+========================================== */
+
+.message img{
+    margin-top:10px;
+    max-width:350px;
+    border-radius:14px;
+    cursor:pointer;
+}
+
+/* ==========================================
+   FILE CARD
+========================================== */
+
+.fileCard{
+    margin-top:12px;
+    background:#1d1d1d;
+    border:1px solid #444;
+    padding:14px;
+    border-radius:12px;
+}
+
+/* ==========================================
+   LOADER
+========================================== */
+
+.loader{
+    display:flex;
+    gap:8px;
+    align-items:center;
+}
+
+.loader div{
+    width:9px;
+    height:9px;
+    border-radius:50%;
+    background:#bdbdbd;
+    animation:bounce .6s infinite alternate;
+}
+
+.loader div:nth-child(2){
+    animation-delay:.2s;
+}
+
+.loader div:nth-child(3){
+    animation-delay:.4s;
+}
+
+@keyframes bounce{
+    to{
+        transform:translateY(-7px);
+    }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width:900px){
+
+.messages{
+    padding:25px;
+}
+
+.cards{
+    grid-template-columns:1fr;
+}
+
+.bubble{
+    max-width:90%;
+}
+
+.welcome h1{
+    font-size:34px;
+}
+
+}
